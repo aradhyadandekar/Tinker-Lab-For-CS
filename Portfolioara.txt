@@ -1,0 +1,47 @@
+<!doctype>
+<html>
+<head>
+<title>Portfolio Aradhya</title>
+</head>
+<body>
+NAME:<u><B>ARADHYA DANDEKAR </B></u><br>
+PRN:<u><b>26070521101</b></U><br>
+EMAIL ID:<u><b>aradhya@gmail.com</B></u><br>
+PHONE NO:<u><b>8975650347</u></b><br>
+OBJECTIVE:<del>Will find out in the Journey :)</del><BR>
+Be an engineer?
+<h3> My Strengths </h3>
+<ul>
+<li>Communication Skills</li>
+<li>Optimism</li>
+</ul>
+<table>
+<table border="1">
+<caption>Skills</caption>
+<thead>
+<tr>
+<th>Skills</th>
+<th>Level</th>
+</tr>
+<tbody>
+<tr>
+<td>C Programming</td>
+<td> Beginner </td>
+</tr>
+<tr>
+<td>Python</td>
+<td> Beginner</td>
+</tr>
+<tr>
+<td> HTML </td>
+<td> Beginner </td>
+</tr>
+<tr>
+<td> MySQL</td>
+<td> Beginner</td>
+
+
+
+
+</body>
+</html>
